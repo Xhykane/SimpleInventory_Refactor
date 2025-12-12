@@ -2,6 +2,11 @@
 
 This repository contains the **refactored version** of a legacy Simple Inventory System application. The project aims to improve code quality, maintainability, and adhere to proper Object-Oriented Design principles by eliminating identified **Code Smells**.
 
+# Our Group :
+1. 2702369516 - MUHAMMAD ASLAM SIDDIQ
+2. 2702376635 - PUTU JEYAN WAHYUDA
+3. 2702379012 - MIKHAEL VICTOR SIAGIAN
+
 ## 📂 Original Source (Legacy Code)
 
 The original code served as a case study for this refactoring project. The codebase suffered from poor design choices and several "Code Smells." The primary issues identified were **Refused Bequest**, **Feature Envy**, and **Primitive Obsession**.
